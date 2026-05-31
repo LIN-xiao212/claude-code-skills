@@ -1,0 +1,9 @@
+node_modules/
+node-v22.13.1-win-x64/
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+Thumbs.db
